@@ -1,2 +1,0 @@
-# gwas-name
-GWAS Name
